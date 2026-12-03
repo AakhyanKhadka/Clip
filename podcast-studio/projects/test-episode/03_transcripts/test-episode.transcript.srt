@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:15,000
+Welcome to the podcast. Today we're
+discussing artificial intelligence and its impact on technology.
+
+2
+00:00:15,000 --> 00:00:30,000
+Thanks for having me. I think AI is going
+to change everything about how we work.
+
+3
+00:00:30,000 --> 00:00:45,000
+Let's talk about the ethical implications.
+There are three main concerns we need to address.
+
+4
+00:00:45,000 --> 00:01:00,000
+First, there's the issue of bias in
+training data. This is a huge problem that needs solving.
+
+5
+00:01:00,000 --> 00:01:15,000
+Second, we need to think about job
+displacement. What happens when AI can do most tasks?
+
+6
+00:01:15,000 --> 00:01:30,000
+Third, privacy concerns are massive.
+Companies are collecting unprecedented amounts of data.
+
+7
+00:01:30,000 --> 00:01:45,000
+These are all valid points. But I think
+the benefits outweigh the risks if we're careful.
+
+8
+00:01:45,000 --> 00:02:00,000
+I agree. We need thoughtful regulation and
+continued dialogue. Thanks for listening!

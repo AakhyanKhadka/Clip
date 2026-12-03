@@ -1,0 +1,70 @@
+{
+  "hosts": [
+    {
+      "id": "host_a",
+      "name": "Host A",
+      "display_name": "Host A",
+      "role": "host",
+      "camera_mapping": {
+        "primary_camera": "cam_1",
+        "fallback_cameras": []
+      },
+      "audio_track": 0,
+      "microphone": {
+        "type": "unknown",
+        "track_index": 0
+      },
+      "visual": {
+        "name_label": true,
+        "lower_third_color": "#2563EB",
+        "accent_color": "#3B82F6"
+      }
+    },
+    {
+      "id": "host_b",
+      "name": "Host B",
+      "display_name": "Host B",
+      "role": "host",
+      "camera_mapping": {
+        "primary_camera": "cam_2",
+        "fallback_cameras": []
+      },
+      "audio_track": 1,
+      "microphone": {
+        "type": "unknown",
+        "track_index": 1
+      },
+      "visual": {
+        "name_label": true,
+        "lower_third_color": "#DC2626",
+        "accent_color": "#EF4444"
+      }
+    }
+  ],
+  "guest_template": {
+    "id": "guest_1",
+    "name": "Guest",
+    "display_name": "Guest",
+    "role": "guest",
+    "camera_mapping": {
+      "primary_camera": "cam_3",
+      "fallback_cameras": []
+    },
+    "audio_track": 2,
+    "microphone": {
+      "type": "unknown",
+      "track_index": 2
+    },
+    "visual": {
+      "name_label": true,
+      "lower_third_color": "#7C3AED",
+      "accent_color": "#A855F7"
+    }
+  },
+  "speaker_identification": {
+    "method": "diarization+audio_track",
+    "confidence_threshold": 0.8,
+    "min_speech_duration": 1.0,
+    "overlap_handling": "preserve"
+  }
+}

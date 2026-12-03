@@ -1,0 +1,172 @@
+{
+  "episode_id": "test-episode",
+  "candidates": [
+    {
+      "id": "clip_003",
+      "start": 45.0,
+      "end": 75.0,
+      "duration": 30.0,
+      "topic": "ethical",
+      "speakers": [
+        "host_a",
+        "host_b"
+      ],
+      "opening_words": "First, there's the issue of bias in training data. This is a huge problem that needs solving.",
+      "closing_words": "Second, we need to think about job displacement. What happens when AI can do most tasks?",
+      "hook_strength": 16,
+      "interesting_content": 16.5,
+      "standalone_context": 20,
+      "engagement": 8,
+      "clarity": 6,
+      "shareability": 5,
+      "visual_potential": 4,
+      "score": 75.5,
+      "confidence": 0.755,
+      "context_requirements": [
+        "References previous context"
+      ],
+      "visual_opportunities": [
+        "Split-screen conversation",
+        "Reaction shots"
+      ],
+      "suggested_title": "Ethical Discussion",
+      "suggested_caption": "Host A, Host B discuss ethical. Ethical Discussion...",
+      "editorial_risks": [],
+      "style_recommendation": "clean_professional"
+    },
+    {
+      "id": "clip_004",
+      "start": 60.0,
+      "end": 90.0,
+      "duration": 30.0,
+      "topic": "ethical",
+      "speakers": [
+        "host_a",
+        "host_b"
+      ],
+      "opening_words": "Second, we need to think about job displacement. What happens when AI can do most tasks?",
+      "closing_words": "Third, privacy concerns are massive. Companies are collecting unprecedented amounts of data.",
+      "hook_strength": 16,
+      "interesting_content": 13.5,
+      "standalone_context": 20,
+      "engagement": 8,
+      "clarity": 6,
+      "shareability": 5,
+      "visual_potential": 4,
+      "score": 72.5,
+      "confidence": 0.725,
+      "context_requirements": [
+        "References previous context"
+      ],
+      "visual_opportunities": [
+        "Split-screen conversation",
+        "Reaction shots"
+      ],
+      "suggested_title": "Ethical Discussion",
+      "suggested_caption": "Host A, Host B discuss ethical. Ethical Discussion...",
+      "editorial_risks": [],
+      "style_recommendation": "clean_professional"
+    },
+    {
+      "id": "clip_006",
+      "start": 90.0,
+      "end": 120.0,
+      "duration": 30.0,
+      "topic": "ethical",
+      "speakers": [
+        "host_a",
+        "host_b"
+      ],
+      "opening_words": "These are all valid points. But I think the benefits outweigh the risks if we're careful.",
+      "closing_words": "I agree. We need thoughtful regulation and continued dialogue. Thanks for listening!",
+      "hook_strength": 16,
+      "interesting_content": 13.0,
+      "standalone_context": 10,
+      "engagement": 8,
+      "clarity": 6,
+      "shareability": 5,
+      "visual_potential": 4,
+      "score": 62.0,
+      "confidence": 0.62,
+      "context_requirements": [
+        "References previous context"
+      ],
+      "visual_opportunities": [
+        "Split-screen conversation",
+        "Reaction shots"
+      ],
+      "suggested_title": "Ethical Discussion",
+      "suggested_caption": "Host A, Host B discuss ethical. Ethical Discussion...",
+      "editorial_risks": [],
+      "style_recommendation": "clean_professional"
+    },
+    {
+      "id": "clip_001",
+      "start": 0.0,
+      "end": 30.0,
+      "duration": 30.0,
+      "topic": "discussing",
+      "speakers": [
+        "host_a",
+        "host_b"
+      ],
+      "opening_words": "Welcome to the podcast. Today we're discussing artificial intelligence and its impact on technology.",
+      "closing_words": "Thanks for having me. I think AI is going to change everything about how we work.",
+      "hook_strength": 14,
+      "interesting_content": 14.5,
+      "standalone_context": 10,
+      "engagement": 8,
+      "clarity": 6,
+      "shareability": 5,
+      "visual_potential": 4,
+      "score": 61.5,
+      "confidence": 0.615,
+      "context_requirements": [
+        "References previous context"
+      ],
+      "visual_opportunities": [
+        "Split-screen conversation",
+        "Reaction shots"
+      ],
+      "suggested_title": "Discussing Discussion",
+      "suggested_caption": "Host A, Host B discuss discussing. Discussing Discussion...",
+      "editorial_risks": [],
+      "style_recommendation": "clean_professional"
+    },
+    {
+      "id": "clip_002",
+      "start": 30.0,
+      "end": 60.0,
+      "duration": 30.0,
+      "topic": "ethical",
+      "speakers": [
+        "host_a",
+        "host_b"
+      ],
+      "opening_words": "Let's talk about the ethical implications. There are three main concerns we need to address.",
+      "closing_words": "First, there's the issue of bias in training data. This is a huge problem that needs solving.",
+      "hook_strength": 12,
+      "interesting_content": 15.5,
+      "standalone_context": 10,
+      "engagement": 8,
+      "clarity": 6,
+      "shareability": 5,
+      "visual_potential": 4,
+      "score": 60.5,
+      "confidence": 0.605,
+      "context_requirements": [
+        "References previous context"
+      ],
+      "visual_opportunities": [
+        "Split-screen conversation",
+        "Reaction shots"
+      ],
+      "suggested_title": "Ethical Discussion",
+      "suggested_caption": "Host A, Host B discuss ethical. Ethical Discussion...",
+      "editorial_risks": [],
+      "style_recommendation": "clean_professional"
+    }
+  ],
+  "selected": [],
+  "rejected": []
+}

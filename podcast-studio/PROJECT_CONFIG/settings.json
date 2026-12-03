@@ -1,0 +1,104 @@
+{
+  "project_name": "podcast-studio",
+  "version": "1.0.0",
+  "description": "Professional AI Podcast Clipping & Video Editing Studio",
+  "default_paths": {
+    "projects_root": "projects",
+    "skills_root": "skills",
+    "tools_root": "tools",
+    "scripts_root": "scripts",
+    "templates_root": "templates",
+    "cache_root": ".cache"
+  },
+  "processing": {
+    "max_parallel_jobs": 2,
+    "ffmpeg_threads": 2,
+    "whisper_model": "large-v3",
+    "whisper_device": "cpu",
+    "transcription_chunk_duration": 0,
+    "use_local_attention": true
+  },
+  "audio": {
+    "target_lufs": -16,
+    "true_peak_ceiling": -1.0,
+    "loudness_range": 11,
+    "sample_rate": 48000,
+    "channels": 2,
+    "noise_reduction": {
+      "enabled": true,
+      "strength": 0.3
+    },
+    "de_essing": {
+      "enabled": true
+    }
+  },
+  "video": {
+    "full_length": {
+      "resolution": "1920x1080",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 18,
+      "preset": "slow"
+    },
+    "shorts": {
+      "resolution": "1080x1920",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 20,
+      "preset": "medium"
+    },
+    "preview": {
+      "resolution": "1280x720",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 23,
+      "preset": "fast"
+    }
+  },
+  "captions": {
+    "style": "professional",
+    "font_size": 48,
+    "font_family": "Inter",
+    "color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline_width": 2,
+    "bottom_margin": 150,
+    "max_chars_per_line": 42,
+    "max_lines": 2,
+    "word_highlight": true,
+    "speaker_labels": true
+  },
+  "editing": {
+    "min_shot_duration": 2.0,
+    "max_cuts_per_minute": 6,
+    "punch_in_scale": 1.10,
+    "push_scale": 1.06,
+    "push_duration_range": [2, 8],
+    "hysteresis_threshold": 0.5,
+    "reaction_shot_threshold": 0.7
+  },
+  "clipping": {
+    "min_duration": 15,
+    "max_duration": 90,
+    "target_durations": [15, 30, 45, 60, 90],
+    "scoring_weights": {
+      "hook_strength": 20,
+      "interesting_content": 20,
+      "standalone_context": 20,
+      "engagement": 15,
+      "clarity": 10,
+      "shareability": 10,
+      "visual_potential": 5
+    },
+    "min_score_threshold": 60
+  },
+  "export": {
+    "formats": ["mp4", "mov", "mp3"],
+    "platforms": ["youtube", "shorts", "reels", "tiktok", "podcast"],
+    "quality_presets": {
+      "youtube": "high",
+      "shorts": "high",
+      "podcast": "standard"
+    }
+  }
+}

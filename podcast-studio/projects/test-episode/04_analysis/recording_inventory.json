@@ -1,0 +1,190 @@
+{
+  "episode_id": "test-episode",
+  "project_path": "projects/test-episode",
+  "sources": [
+    {
+      "path": "projects/test-episode/01_raw/audio_track.wav",
+      "filename": "audio_track.wav",
+      "size_bytes": 3840078,
+      "sha256": "cf071f24f41b1f9f4c3e61164446c91e89c9211b4427954f1d302e85b1a2fc8a",
+      "duration": 120.0,
+      "format_name": "wav",
+      "format_long_name": "WAV / WAVE (Waveform Audio)",
+      "bit_rate": 256005,
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "audio",
+          "codec_name": "pcm_s16le",
+          "codec_long_name": "PCM signed 16-bit little-endian",
+          "width": null,
+          "height": null,
+          "sample_rate": 16000,
+          "channels": 1,
+          "channel_layout": null,
+          "duration": 120.0,
+          "bit_rate": 256000,
+          "language": null,
+          "tags": {}
+        }
+      ],
+      "is_video": false,
+      "is_audio": true,
+      "width": null,
+      "height": null,
+      "fps": null,
+      "audio_channels": 1,
+      "audio_sample_rate": 16000
+    },
+    {
+      "path": "projects/test-episode/01_raw/camera_1.mp4",
+      "filename": "camera_1.mp4",
+      "size_bytes": 4950240,
+      "sha256": "455e011d3a3e2a06638bd43780f8ba69135350a2acf44f2f7c8b1bf56c210770",
+      "duration": 120.0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "bit_rate": 330016,
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "width": 1920,
+          "height": 1080,
+          "sample_rate": null,
+          "channels": null,
+          "channel_layout": null,
+          "duration": 120.0,
+          "bit_rate": 253866,
+          "language": "und",
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]",
+            "encoder": "Lavc61.19.101 libx264"
+          }
+        },
+        {
+          "index": 1,
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "width": null,
+          "height": null,
+          "sample_rate": 44100,
+          "channels": 1,
+          "channel_layout": "mono",
+          "duration": 120.0,
+          "bit_rate": 69270,
+          "language": "und",
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "is_video": true,
+      "is_audio": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": null,
+      "audio_channels": 1,
+      "audio_sample_rate": 44100
+    },
+    {
+      "path": "projects/test-episode/01_raw/camera_2.mp4",
+      "filename": "camera_2.mp4",
+      "size_bytes": 4950240,
+      "sha256": "455e011d3a3e2a06638bd43780f8ba69135350a2acf44f2f7c8b1bf56c210770",
+      "duration": 120.0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "bit_rate": 330016,
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "width": 1920,
+          "height": 1080,
+          "sample_rate": null,
+          "channels": null,
+          "channel_layout": null,
+          "duration": 120.0,
+          "bit_rate": 253866,
+          "language": "und",
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]",
+            "encoder": "Lavc61.19.101 libx264"
+          }
+        },
+        {
+          "index": 1,
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "width": null,
+          "height": null,
+          "sample_rate": 44100,
+          "channels": 1,
+          "channel_layout": "mono",
+          "duration": 120.0,
+          "bit_rate": 69270,
+          "language": "und",
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "is_video": true,
+      "is_audio": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": null,
+      "audio_channels": 1,
+      "audio_sample_rate": 44100
+    }
+  ],
+  "total_duration": 120.0,
+  "has_multiple_cameras": true,
+  "has_separate_audio_tracks": true,
+  "sync_candidates": [
+    {
+      "type": "multi_camera",
+      "sources": [
+        "camera_1.mp4",
+        "camera_2.mp4"
+      ],
+      "method": "audio_waveform_matching",
+      "confidence": "needs_analysis"
+    },
+    {
+      "type": "separate_audio",
+      "video_sources": [
+        "camera_1.mp4",
+        "camera_2.mp4"
+      ],
+      "audio_sources": [
+        "audio_track.wav"
+      ],
+      "method": "audio_waveform_matching",
+      "confidence": "needs_analysis"
+    }
+  ],
+  "camera_assignments": {
+    "camera_1.mp4": "host_a",
+    "camera_2.mp4": "host_b"
+  },
+  "issues": [],
+  "warnings": [
+    "Low sample rate: audio_track.wav (16000Hz)"
+  ]
+}

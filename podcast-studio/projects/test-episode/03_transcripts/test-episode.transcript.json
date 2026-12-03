@@ -1,0 +1,101 @@
+{
+  "source_file": "test-episode",
+  "language": "en",
+  "duration": 120.0,
+  "speakers": ["host_a", "host_b"],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 15.0,
+      "text": "Welcome to the podcast. Today we're discussing artificial intelligence and its impact on technology.",
+      "speaker": "host_a",
+      "words": [
+        {"word": "Welcome", "start": 0.0, "end": 0.5, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "to", "start": 0.5, "end": 0.7, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "the", "start": 0.7, "end": 0.9, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "podcast", "start": 0.9, "end": 1.5, "confidence": 0.95, "speaker": "host_a"}
+      ]
+    },
+    {
+      "id": 1,
+      "start": 15.0,
+      "end": 30.0,
+      "text": "Thanks for having me. I think AI is going to change everything about how we work.",
+      "speaker": "host_b",
+      "words": [
+        {"word": "Thanks", "start": 15.0, "end": 15.5, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "for", "start": 15.5, "end": 15.7, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "having", "start": 15.7, "end": 16.0, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "me", "start": 16.0, "end": 16.2, "confidence": 0.95, "speaker": "host_b"}
+      ]
+    },
+    {
+      "id": 2,
+      "start": 30.0,
+      "end": 45.0,
+      "text": "Let's talk about the ethical implications. There are three main concerns we need to address.",
+      "speaker": "host_a",
+      "words": [
+        {"word": "Let's", "start": 30.0, "end": 30.5, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "talk", "start": 30.5, "end": 31.0, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "about", "start": 31.0, "end": 31.5, "confidence": 0.95, "speaker": "host_a"}
+      ]
+    },
+    {
+      "id": 3,
+      "start": 45.0,
+      "end": 60.0,
+      "text": "First, there's the issue of bias in training data. This is a huge problem that needs solving.",
+      "speaker": "host_b",
+      "words": [
+        {"word": "First", "start": 45.0, "end": 45.5, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "there's", "start": 45.5, "end": 46.0, "confidence": 0.95, "speaker": "host_b"}
+      ]
+    },
+    {
+      "id": 4,
+      "start": 60.0,
+      "end": 75.0,
+      "text": "Second, we need to think about job displacement. What happens when AI can do most tasks?",
+      "speaker": "host_a",
+      "words": [
+        {"word": "Second", "start": 60.0, "end": 60.5, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "we", "start": 60.5, "end": 60.7, "confidence": 0.95, "speaker": "host_a"}
+      ]
+    },
+    {
+      "id": 5,
+      "start": 75.0,
+      "end": 90.0,
+      "text": "Third, privacy concerns are massive. Companies are collecting unprecedented amounts of data.",
+      "speaker": "host_b",
+      "words": [
+        {"word": "Third", "start": 75.0, "end": 75.5, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "privacy", "start": 75.5, "end": 76.0, "confidence": 0.95, "speaker": "host_b"}
+      ]
+    },
+    {
+      "id": 6,
+      "start": 90.0,
+      "end": 105.0,
+      "text": "These are all valid points. But I think the benefits outweigh the risks if we're careful.",
+      "speaker": "host_a",
+      "words": [
+        {"word": "These", "start": 90.0, "end": 90.5, "confidence": 0.95, "speaker": "host_a"},
+        {"word": "are", "start": 90.5, "end": 90.7, "confidence": 0.95, "speaker": "host_a"}
+      ]
+    },
+    {
+      "id": 7,
+      "start": 105.0,
+      "end": 120.0,
+      "text": "I agree. We need thoughtful regulation and continued dialogue. Thanks for listening!",
+      "speaker": "host_b",
+      "words": [
+        {"word": "I", "start": 105.0, "end": 105.2, "confidence": 0.95, "speaker": "host_b"},
+        {"word": "agree", "start": 105.2, "end": 105.7, "confidence": 0.95, "speaker": "host_b"}
+      ]
+    }
+  ]
+}

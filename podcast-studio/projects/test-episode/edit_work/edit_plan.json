@@ -1,0 +1,32 @@
+{
+  "episode_id": "test-episode",
+  "source_files": [
+    "audio_track.wav",
+    "camera_1.mp4",
+    "camera_2.mp4"
+  ],
+  "cuts": [],
+  "compositions": [
+    {
+      "name": "side_by_side",
+      "type": "side_by_side",
+      "start": 0.0,
+      "end": 105.0,
+      "primary_speaker": "host_a",
+      "secondary_speaker": null,
+      "parameters": null
+    },
+    {
+      "name": "closeup_b",
+      "type": "closeup_b",
+      "start": 105.0,
+      "end": 120.0,
+      "primary_speaker": "host_b",
+      "secondary_speaker": null,
+      "parameters": null
+    }
+  ],
+  "total_duration": 120.0,
+  "edited_duration": 120.0,
+  "status": "draft"
+}

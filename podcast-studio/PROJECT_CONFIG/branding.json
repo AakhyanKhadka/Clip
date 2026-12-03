@@ -1,0 +1,76 @@
+{
+  "brand": "default",
+  "name": "Podcast Studio",
+  "tagline": "Professional Podcast Production",
+  "colors": {
+    "primary": "#2563EB",
+    "secondary": "#7C3AED",
+    "accent": "#F59E0B",
+    "background": "#0F172A",
+    "surface": "#1E293B",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#94A3B8",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "error": "#EF4444"
+  },
+  "gradients": {
+    "primary": "linear-gradient(135deg, #2563EB 0%, #7C3AED 100%)",
+    "secondary": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)"
+  },
+  "typography": {
+    "font_family": "Inter",
+    "font_weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "sizes": {
+      "xs": 12,
+      "sm": 14,
+      "base": 16,
+      "lg": 18,
+      "xl": 24,
+      "2xl": 32,
+      "3xl": 48,
+      "4xl": 64
+    }
+  },
+  "logo": {
+    "path": "assets/logo.png",
+    "dark_path": "assets/logo-dark.png",
+    "width": 120,
+    "height": 120
+  },
+  "lower_third": {
+    "template": "templates/lower-third.html",
+    "animation_duration": 0.5,
+    "display_duration": 5.0,
+    "position": "bottom",
+    "margin": 80
+  },
+  "intro_outro": {
+    "intro_template": "templates/intro.html",
+    "outro_template": "templates/outro.html",
+    "intro_duration": 5.0,
+    "outro_duration": 8.0,
+    "music_fade_in": 1.0,
+    "music_fade_out": 2.0
+  },
+  "watermark": {
+    "enabled": true,
+    "path": "assets/watermark.png",
+    "position": "top-right",
+    "opacity": 0.3,
+    "margin": 20
+  },
+  "social": {
+    "youtube": "",
+    "twitter": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "website": ""
+  }
+}

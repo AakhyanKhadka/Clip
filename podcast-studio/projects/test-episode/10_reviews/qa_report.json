@@ -1,0 +1,44 @@
+{
+  "episode_id": "test-episode",
+  "checks": [
+    {
+      "check_type": "audio",
+      "name": "loudness",
+      "status": "warn",
+      "message": "Loudness -21.77 LUFS differs from target -16",
+      "details": null
+    },
+    {
+      "check_type": "audio",
+      "name": "true_peak",
+      "status": "pass",
+      "message": "Peak -18.060759 dB below ceiling -1.0 dB",
+      "details": null
+    },
+    {
+      "check_type": "video",
+      "name": "black_frames",
+      "status": "pass",
+      "message": "No black frames detected",
+      "details": null
+    },
+    {
+      "check_type": "video",
+      "name": "freeze",
+      "status": "pass",
+      "message": "No frozen frames detected",
+      "details": null
+    },
+    {
+      "check_type": "video",
+      "name": "duration",
+      "status": "pass",
+      "message": "Duration: 30.0s",
+      "details": null
+    }
+  ],
+  "passed": 4,
+  "warnings": 1,
+  "failed": 0,
+  "overall_status": "warn"
+}

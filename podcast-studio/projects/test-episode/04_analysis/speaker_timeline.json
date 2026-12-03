@@ -1,0 +1,104 @@
+{
+  "episode_id": "test-episode",
+  "speakers": {
+    "host_a": {
+      "name": "Host A",
+      "color": "#3B82F6",
+      "camera": "unknown",
+      "audio_track": 0
+    },
+    "host_b": {
+      "name": "Host B",
+      "color": "#EF4444",
+      "camera": "unknown",
+      "audio_track": 1
+    }
+  },
+  "segments": [
+    {
+      "speaker_id": "host_a",
+      "start": 0.0,
+      "end": 15.0,
+      "duration": 15.0,
+      "text": "Welcome to the podcast. Today we're discussing artificial intelligence and its impact on technology.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_b",
+      "start": 15.0,
+      "end": 30.0,
+      "duration": 15.0,
+      "text": "Thanks for having me. I think AI is going to change everything about how we work.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_a",
+      "start": 30.0,
+      "end": 45.0,
+      "duration": 15.0,
+      "text": "Let's talk about the ethical implications. There are three main concerns we need to address.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_b",
+      "start": 45.0,
+      "end": 60.0,
+      "duration": 15.0,
+      "text": "First, there's the issue of bias in training data. This is a huge problem that needs solving.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_a",
+      "start": 60.0,
+      "end": 75.0,
+      "duration": 15.0,
+      "text": "Second, we need to think about job displacement. What happens when AI can do most tasks?",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_b",
+      "start": 75.0,
+      "end": 90.0,
+      "duration": 15.0,
+      "text": "Third, privacy concerns are massive. Companies are collecting unprecedented amounts of data.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_a",
+      "start": 90.0,
+      "end": 105.0,
+      "duration": 15.0,
+      "text": "These are all valid points. But I think the benefits outweigh the risks if we're careful.",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    },
+    {
+      "speaker_id": "host_b",
+      "start": 105.0,
+      "end": 120.0,
+      "duration": 15.0,
+      "text": "I agree. We need thoughtful regulation and continued dialogue. Thanks for listening!",
+      "confidence": 1.0,
+      "source_file": "test-episode"
+    }
+  ],
+  "camera_mapping": {
+    "camera_1.mp4": "host_a",
+    "camera_2.mp4": "host_b"
+  },
+  "audio_track_mapping": {
+    "host_a": 0,
+    "host_b": 1
+  },
+  "total_speech_time": {
+    "host_a": 60.0,
+    "host_b": 60.0
+  },
+  "overlap_regions": []
+}
