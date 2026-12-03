@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0F172A; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.preview {
+    width: 720px;
+    height: 1280px;
+    position: relative;
+    overflow: hidden;
+    background: #0F172A;
+}
+.host-a {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 80%;
+    background: linear-gradient(180deg, #1E3A8A 0%, #1E293B 100%);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+}
+.host-b {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50%;
+    height: 80%;
+    background: linear-gradient(180deg, #991B1B 0%, #1E293B 100%);
+    clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%);
+}
+.host-silhouette-a, .host-silhouette-b {
+    position: absolute;
+    bottom: 0;
+    width: 65%;
+    height: 70%;
+    border-radius: 50% 50% 0 0;
+}
+.host-silhouette-a {
+    left: 17%;
+    background: linear-gradient(180deg, #3B82F6, #1E40AF);
+}
+.host-silhouette-b {
+    right: 17%;
+    background: linear-gradient(180deg, #EF4444, #991B1B);
+}
+.caption-a {
+    position: absolute;
+    top: 15%;
+    left: 5%;
+    right: 55%;
+    background: rgba(37, 99, 235, 0.9);
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+.caption-b {
+    position: absolute;
+    top: 15%;
+    right: 5%;
+    left: 55%;
+    background: rgba(220, 38, 38, 0.9);
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+.vs-badge {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background: #F59E0B;
+    color: #0F172A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 24px;
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.5);
+}
+.reaction-icon {
+    position: absolute;
+    top: 60%;
+    font-size: 48px;
+}
+.style-label {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #94A3B8;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div class="preview">
+    <div class="host-a"><div class="host-silhouette-a"></div></div>
+    <div class="host-b"><div class="host-silhouette-b"></div></div>
+    <div class="caption-a">"AI will create more jobs than it destroys"</div>
+    <div class="caption-b">"But what about the transition period?"</div>
+    <div class="vs-badge">VS</div>
+    <div class="reaction-icon" style="top: 60%; left: 15%;">🤔</div>
+    <div class="reaction-icon" style="top: 60%; right: 15%;">💭</div>
+    <div class="style-label">Style D: Two-Host Debate</div>
+</div>
+</body>
+</html>

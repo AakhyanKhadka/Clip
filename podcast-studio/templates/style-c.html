@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0F172A; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.preview {
+    width: 720px;
+    height: 1280px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+}
+.host-a {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45%;
+    height: 50%;
+    background: linear-gradient(180deg, #334155, #1E293B);
+    border-radius: 0 0 0 20px;
+}
+.host-silhouette {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 60%;
+    height: 70%;
+    background: linear-gradient(180deg, #64748B, #334155);
+    border-radius: 50% 50% 0 0;
+}
+.content-area {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 55%;
+    height: 50%;
+    background: #1E293B;
+    padding: 20px;
+}
+.key-point {
+    background: rgba(37, 99, 235, 0.2);
+    border-left: 4px solid #3B82F6;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 18px;
+    color: #F8FAFC;
+}
+.number-badge {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background: #3B82F6;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 28px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+.caption {
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+    right: 5%;
+    font-size: 20px;
+    color: #F8FAFC;
+    background: rgba(15, 23, 42, 0.9);
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+.diagram {
+    position: absolute;
+    top: 55%;
+    right: 5%;
+    width: 35%;
+    height: 30%;
+    background: rgba(59, 130, 246, 0.1);
+    border: 2px dashed #3B82F6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3B82F6;
+    font-size: 18px;
+}
+.style-label {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #94A3B8;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div class="preview">
+    <div class="host-a"><div class="host-silhouette"></div></div>
+    <div class="content-area">
+        <div class="key-point"><span class="number-badge">1</span>Bias in training data</div>
+        <div class="key-point"><span class="number-badge">2</span>Job displacement</div>
+        <div class="key-point"><span class="number-badge">3</span>Privacy concerns</div>
+    </div>
+    <div class="diagram">Diagram</div>
+    <div class="caption">Three key ethical concerns with AI</div>
+    <div class="style-label">Style C: Educational</div>
+</div>
+</body>
+</html>

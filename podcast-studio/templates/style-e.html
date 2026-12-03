@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0F172A; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.preview {
+    width: 720px;
+    height: 1280px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #1C1917 0%, #292524 50%, #1C1917 100%);
+}
+.host-a {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 75%;
+    background: linear-gradient(180deg, transparent 0%, #44403C 100%);
+    border-radius: 50% 50% 0 0;
+}
+.host-silhouette {
+    position: absolute;
+    bottom: 0;
+    width: 50%;
+    height: 80%;
+    background: linear-gradient(180deg, #78716C, #44403C);
+    border-radius: 50% 50% 0 0;
+}
+.caption {
+    position: absolute;
+    bottom: 10%;
+    left: 10%;
+    right: 10%;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;
+    font-style: italic;
+    color: #FAFAF9;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+    line-height: 1.5;
+}
+.quote-mark {
+    position: absolute;
+    top: 15%;
+    left: 15%;
+    font-size: 120px;
+    color: rgba(245, 158, 11, 0.3);
+    font-family: Georgia, serif;
+}
+.broll-overlay {
+    position: absolute;
+    top: 30%;
+    right: 5%;
+    width: 40%;
+    height: 30%;
+    background: rgba(120, 113, 108, 0.3);
+    border: 2px solid rgba(245, 158, 11, 0.5);
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A8A29E;
+    font-size: 18px;
+}
+.style-label {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #94A3B8;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div class="preview">
+    <div class="quote-mark">"</div>
+    <div class="host-a"><div class="host-silhouette"></div></div>
+    <div class="broll-overlay">B-Roll Footage</div>
+    <div class="caption">Every great innovation starts with a simple question: what if?</div>
+    <div class="style-label">Style E: Storytelling</div>
+</div>
+</body>
+</html>

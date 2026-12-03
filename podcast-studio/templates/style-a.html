@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0F172A; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.preview {
+    width: 720px;
+    height: 1280px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+}
+.host-a {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background: linear-gradient(180deg, transparent 0%, #2d3561 100%);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.host-silhouette {
+    width: 60%;
+    height: 80%;
+    background: linear-gradient(180deg, #4a5568 0%, #2d3748 100%);
+    border-radius: 50% 50% 0 0;
+    position: relative;
+}
+.host-silhouette::before {
+    content: '';
+    position: absolute;
+    width: 40%;
+    height: 40%;
+    background: #4a5568;
+    border-radius: 50%;
+    top: -15%;
+    left: 30%;
+}
+.caption {
+    position: absolute;
+    bottom: 15%;
+    left: 10%;
+    right: 10%;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    line-height: 1.5;
+}
+.lower-third {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    background: rgba(37, 99, 235, 0.9);
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 22px;
+    backdrop-filter: blur(10px);
+}
+.logo {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 24px;
+    color: white;
+}
+.style-label {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #94A3B8;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div class="preview">
+    <div class="logo">PS</div>
+    <div class="lower-third">Host A</div>
+    <div class="host-a">
+        <div class="host-silhouette"></div>
+    </div>
+    <div class="caption">"The future of AI is about augmenting human capabilities, not replacing them."</div>
+    <div class="style-label">Style A: Clean Professional</div>
+</div>
+</body>
+</html>
